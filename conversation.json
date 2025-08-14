@@ -1,0 +1,198 @@
+{
+  "version": "1.0.0",
+  "language": "en-GB",
+  "disclaimer": "This tool is a research prototype and not medical advice. Seek professional care for concerning symptoms.",
+  "flow": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "fields": {
+    "age": {
+      "label": "How old are you?",
+      "type": "number",
+      "min": 18,
+      "max": 90,
+      "step": 1
+    },
+    "sex": {
+      "label": "What is your sex?",
+      "type": "select",
+      "options": [
+        {
+          "label": "Female",
+          "value": 0
+        },
+        {
+          "label": "Male",
+          "value": 1
+        }
+      ]
+    },
+    "cp": {
+      "label": "What kind of chest pain do you experience?",
+      "type": "select",
+      "options": [
+        {
+          "label": "Typical angina",
+          "value": 0
+        },
+        {
+          "label": "Atypical angina",
+          "value": 1
+        },
+        {
+          "label": "Non-anginal pain",
+          "value": 2
+        },
+        {
+          "label": "Asymptomatic",
+          "value": 3
+        }
+      ]
+    },
+    "trestbps": {
+      "label": "Resting blood pressure (mm Hg)",
+      "type": "number",
+      "min": 80,
+      "max": 220,
+      "step": 1
+    },
+    "chol": {
+      "label": "Serum cholesterol (mg/dl)",
+      "type": "number",
+      "min": 100,
+      "max": 600,
+      "step": 1
+    },
+    "fbs": {
+      "label": "Is your fasting blood sugar > 120 mg/dl?",
+      "type": "select",
+      "options": [
+        {
+          "label": "No",
+          "value": 0
+        },
+        {
+          "label": "Yes",
+          "value": 1
+        }
+      ]
+    },
+    "restecg": {
+      "label": "Resting ECG results",
+      "type": "select",
+      "options": [
+        {
+          "label": "Normal",
+          "value": 0
+        },
+        {
+          "label": "ST-T abnormality",
+          "value": 1
+        },
+        {
+          "label": "Left ventricular hypertrophy",
+          "value": 2
+        }
+      ]
+    },
+    "thalach": {
+      "label": "Maximum heart rate achieved",
+      "type": "number",
+      "min": 60,
+      "max": 220,
+      "step": 1
+    },
+    "exang": {
+      "label": "Exercise induced angina?",
+      "type": "select",
+      "options": [
+        {
+          "label": "No",
+          "value": 0
+        },
+        {
+          "label": "Yes",
+          "value": 1
+        }
+      ]
+    },
+    "oldpeak": {
+      "label": "ST depression induced by exercise (oldpeak)",
+      "type": "number",
+      "min": 0,
+      "max": 6.5,
+      "step": 0.1
+    },
+    "slope": {
+      "label": "Slope of the peak exercise ST segment",
+      "type": "select",
+      "options": [
+        {
+          "label": "Upsloping",
+          "value": 0
+        },
+        {
+          "label": "Flat",
+          "value": 1
+        },
+        {
+          "label": "Downsloping",
+          "value": 2
+        }
+      ]
+    },
+    "ca": {
+      "label": "Number of major vessels (0\u20134) coloured by fluoroscopy",
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "step": 1
+    },
+    "thal": {
+      "label": "Thalassemia result",
+      "type": "select",
+      "options": [
+        {
+          "label": "Unknown",
+          "value": 0
+        },
+        {
+          "label": "Fixed defect",
+          "value": 1
+        },
+        {
+          "label": "Normal",
+          "value": 2
+        },
+        {
+          "label": "Reversible defect",
+          "value": 3
+        }
+      ]
+    }
+  },
+  "explanations": {
+    "title": "Why this result?",
+    "positive_intro": "These factors increased your risk most:",
+    "negative_intro": "These factors decreased your risk:",
+    "feature_aliases": {
+      "cp": "Chest pain type",
+      "thalach": "Max heart rate",
+      "oldpeak": "ST depression",
+      "ca": "Vessels (fluoroscopy)",
+      "thal": "Thalassemia"
+    }
+  }
+}
